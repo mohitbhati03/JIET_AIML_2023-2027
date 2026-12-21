@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechClub Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>TechClub</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#events">Events</a>
+      <a href="#contact">Contact</a>
+      <button id="themeBtn">Dark Mode</button>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h2>Learn. Build. Share.</h2>
+    <p>A student community for web developers.</p>
+  </section>
+
+  <section id="events">
+    <h2>Upcoming Events</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>HTML Bootcamp</h3>
+        <p>Basics of the web.</p>
+      </article>
+      <article class="card">
+        <h3>JS Workshop</h3>
+        <p>DOM and events.</p>
+      </article>
+      <article class="card">
+        <h3>Hackathon</h3>
+        <p>24 hours of coding.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Join Us</h2>
+    <form id="joinForm" novalidate>
+      <input type="text" id="name" placeholder="Your name">
+      <input type="email" id="email" placeholder="Your email">
+      <button type="submit">Register</button>
+    </form>
+    <p id="msg" role="status"></p>
+  </section>
+
+  <footer>
+    &copy; <span id="year"></span> TechClub
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
