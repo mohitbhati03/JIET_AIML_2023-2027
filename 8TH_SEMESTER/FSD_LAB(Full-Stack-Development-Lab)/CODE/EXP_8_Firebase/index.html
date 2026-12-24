@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Firebase Notes</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 420px; margin: 24px auto; padding: 0 12px; }
+    input { padding: 8px; margin: 4px 0; width: 100%; box-sizing: border-box; }
+    button { padding: 7px 14px; margin: 4px 4px 4px 0; border: 0; border-radius: 6px;
+             background: #f57c00; color: #fff; cursor: pointer; }
+    li { display: flex; justify-content: space-between; align-items: center; }
+    #error { color: crimson; }
+  </style>
+</head>
+<body>
+  <h1>Firebase Notes</h1>
+
+  <section id="authBox">
+    <input id="email" type="email" placeholder="Email">
+    <input id="password" type="password" placeholder="Password (min 6 characters)">
+    <button id="signup">Sign Up</button>
+    <button id="login">Log In</button>
+  </section>
+
+  <section id="appBox" hidden>
+    <p>Signed in as <b id="who"></b> <button id="logout">Log Out</button></p>
+    <form id="noteForm">
+      <input id="note" placeholder="Write a note" maxlength="200">
+      <button type="submit">Add Note</button>
+    </form>
+    <ul id="notes"></ul>
+  </section>
+
+  <p id="error"></p>
+  <script type="module" src="/main.js"></script>
+</body>
+</html>

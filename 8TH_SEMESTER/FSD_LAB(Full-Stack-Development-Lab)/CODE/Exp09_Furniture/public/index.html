@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReFurnish - Used Furniture Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>ReFurnish</h1>
+    <nav>
+      <button data-tab="shop">Shop</button>
+      <button data-tab="sell">Sell</button>
+      <button data-tab="admin">Admin</button>
+    </nav>
+  </header>
+  <p id="toast" role="status"></p>
+
+  <section id="shop">
+    <h2>Refurbished Furniture</h2>
+    <div id="shopList" class="grid"></div>
+  </section>
+
+  <section id="sell" hidden>
+    <h2>Sell Your Furniture</h2>
+    <form id="sellForm">
+      <input name="seller" placeholder="Your name" required>
+      <input name="title" placeholder="Item (e.g. Teak Chair)" required>
+      <select name="condition">
+        <option>Good</option><option>Fair</option><option>Needs repair</option>
+      </select>
+      <input name="askingPrice" type="number" min="1" placeholder="Asking price (₹)" required>
+      <button type="submit">Submit</button>
+    </form>
+    <h3>My Requests</h3>
+    <div id="myList" class="grid"></div>
+  </section>
+
+  <section id="admin" hidden>
+    <h2>Admin Dashboard</h2>
+    <input id="key" type="password" placeholder="Admin key">
+    <button id="loginBtn">Load</button>
+    <div id="stats" class="grid"></div>
+    <div id="adminList" class="grid"></div>
+  </section>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
